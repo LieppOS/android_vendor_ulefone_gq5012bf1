@@ -16,6 +16,13 @@ prebuilt_apex {
     soc_specific: true,
 }
 
+// LieppOS: raw stock ThermoVue APK for device/ulefone/gq5012bf1/thermovue
+// (64-bit-only repack).
+filegroup {
+    name: "M170infisens-apk",
+    srcs: ["proprietary/system/app/M170infisens/M170infisens.apk"],
+}
+
 android_app_import {
     name: "M170infisens",
     owner: "ulefone",

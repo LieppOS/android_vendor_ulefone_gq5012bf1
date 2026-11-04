@@ -6,35 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/ulefone/gq5012bf1
 
 PRODUCT_COPY_FILES += \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libMNN.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libMNN.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libMNN_GL.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libMNN_GL.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libMNN_OpenCL.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libMNN_OpenCL.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libMNN_Vulkan.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libMNN_Vulkan.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_doc.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_doc.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_facebeauty.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_facebeauty.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_facedetect.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_facedetect.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_facedetection.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_facedetection.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_filter.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_filter.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_glut.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_glut.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_panorama.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_panorama.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_portrait_bokeh.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_portrait_bokeh.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libaw_skinmask.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libaw_skinmask.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libawtoken.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libawtoken.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libc++_shared.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libc++_shared.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libfusion.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libfusion.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libjni_yuv_encode.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libjni_yuv_encode.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libpixsmart_hdr.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libpixsmart_hdr.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libpixsmart_mf_base.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libpixsmart_mf_base.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libpixsmart_mf_base2.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libpixsmart_mf_base2.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libpixsmart_mfsr.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libpixsmart_mfsr.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libpixsmart_ns.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libpixsmart_ns.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libsxs_aiscene.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libsxs_aiscene.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libsxs_exp_ctrl.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libsxs_exp_ctrl.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libsxs_hdshot.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libsxs_hdshot.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libsxs_portrait_plus.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libsxs_portrait_plus.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libsxsturbojpeg.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libsxsturbojpeg.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libtensorflowlite.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libtensorflowlite.so \
-    vendor/ulefone/gq5012bf1/proprietary/system_ext/app/Camera/lib/arm64/libtensorflowlite_gpu_delegate.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/Camera/lib/arm64/libtensorflowlite_gpu_delegate.so \
     vendor/ulefone/gq5012bf1/proprietary/system_ext/bin/aee_aed64:$(TARGET_COPY_OUT_SYSTEM_EXT)/bin/aee_aed64 \
     vendor/ulefone/gq5012bf1/proprietary/system_ext/bin/aee_aed64_v2:$(TARGET_COPY_OUT_SYSTEM_EXT)/bin/aee_aed64_v2 \
     vendor/ulefone/gq5012bf1/proprietary/system_ext/bin/aee_v2:$(TARGET_COPY_OUT_SYSTEM_EXT)/bin/aee_v2 \
@@ -2608,25 +2579,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     com.google.android.widevine.nonupdatable \
     M170infisens \
-    YftBarometer \
-    YftMiniScreen \
-    YftOutdoorLightUlefone \
-    YftRedBlueLight \
-    YftSensorCalibration \
-    YftStepRecord \
-    YftSuperScreen \
-    YftTorch \
     ImsServiceEntitlement \
-    ATMWifiMeta \
-    Camera \
-    Gallery2Drm \
-    OP08Ims \
-    OP12Ims \
-    YGPS \
-    YftFmRadio \
-    mediatek-res \
-    ImsService \
-    OP12ImsPco \
     CommandService.xml \
     android.hardware.bluetooth-service-mediatek.xml \
     android.hardware.boot-service.mtk.xml \

@@ -2626,7 +2626,6 @@ PRODUCT_PACKAGES += \
     YftFmRadio \
     mediatek-res \
     ImsService \
-    Nfc_st \
     OP12ImsPco \
     CommandService.xml \
     android.hardware.bluetooth-service-mediatek.xml \

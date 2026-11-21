@@ -461,7 +461,6 @@ PRODUCT_COPY_FILES += \
     vendor/ulefone/gq5012bf1/proprietary/vendor/etc/init/vibrator-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vibrator-mtk-default.rc \
     vendor/ulefone/gq5012bf1/proprietary/vendor/etc/init/volte_clientapi_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/volte_clientapi_ua.rc \
     vendor/ulefone/gq5012bf1/proprietary/vendor/etc/init/wlan_assistant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wlan_assistant.rc \
-    vendor/ulefone/gq5012bf1/proprietary/vendor/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st.conf \
     vendor/ulefone/gq5012bf1/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/ulefone/gq5012bf1/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
     vendor/ulefone/gq5012bf1/proprietary/vendor/etc/md/apncfg/202_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/202_01.conf \
